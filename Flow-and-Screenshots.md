@@ -1,1 +1,1 @@
-Screenshots and Flow
+![Start of the game](http://www.old-games.com/screenshot/7249-3-battleship.jpg)

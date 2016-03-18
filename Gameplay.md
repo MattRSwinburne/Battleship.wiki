@@ -10,10 +10,10 @@ Each player is given 6 Battleships of different sizes to place onto co-ordinates
 
 ## Battleships:
 Each player is given 5 battleships:
-2 Destroyers (2 units in size);
-1 Submarine (3 units in size);
-1 Battleship (4 units in size);
-1 Aircraft Carrier (5 units in size);
+* 2 Destroyers (2 units in size)
+* 1 Submarine (3 units in size)
+* 1 Battleship (4 units in size)
+* 1 Aircraft Carrier (5 units in size)
 
 ## Gameplay
 Once each player has placed their battleships on the grid the game begins.
@@ -27,3 +27,4 @@ If a battleship has been 'hit' in every position it takes up on the grid, then t
 To win the game a player must 'sink' all of the enemy's battleships. 
 
 
+### References:

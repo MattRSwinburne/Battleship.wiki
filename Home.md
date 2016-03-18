@@ -1,4 +1,4 @@
-A fresh new take on a classic game, enjoyed by many.
+A fresh new take on a classic game enjoyed by many.
 
 
 1 [[Team and Title Details|Battleship Team]]                

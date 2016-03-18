@@ -11,6 +11,6 @@ Each player can see the location of their own ships  but not their opponent's.  
 To fire at a position, use the mouse to click anywhere in that square and it will be marked with an 'X'; coloured red if the shot hit an enemy ship or grey if it missed.
 To surrender, click the 'Surrender' button and click 'yes' on the following prompt.
 
-### Settings
+## Settings
 To reduce the game volume, use the mouse to drag the 'volume' slider.  You can also click anywhere in the 'volume' bar and the slider will snap to that position.
 
